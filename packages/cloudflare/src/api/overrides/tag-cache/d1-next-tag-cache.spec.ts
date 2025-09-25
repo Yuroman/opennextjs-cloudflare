@@ -59,7 +59,7 @@ describe("D1NextModeTagCache", () => {
 			env: {
 				[BINDING_NAME]: mockDb,
 			},
-		} as ReturnType<typeof getCloudflareContext>);
+		} as unknown as ReturnType<typeof getCloudflareContext>);
 
 		// Reset global config
 		(globalThis as { openNextConfig?: { dangerous?: { disableTagCache?: boolean } } }).openNextConfig = {
